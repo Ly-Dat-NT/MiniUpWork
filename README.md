@@ -200,15 +200,15 @@ Use `run_local.py` for initialization and upgrades; do not execute all SQL files
 
 | Record type | Count |
 | --- | ---: |
-| User accounts | 50 |
-| Clients | 15 |
-| Freelancers | 35 |
+| User accounts | 14051 |
+| Clients | 4918 |
+| Freelancers | 10536 |
 | Categories | 10 |
-| Jobs | 50 |
-| Open jobs | 10 |
-| Proposals | 112 |
-| Contracts | 12 |
-| Reviews | 12 |
+| Jobs | 38744 |
+| Open jobs | 17516 |
+| Proposals | 354116 |
+| Contracts | 18239 |
+| Reviews | 63019 |
 
 These counts describe the initial seeded dataset, not the current state of a database after user activity. All sample marketplace data is fictional.
 
